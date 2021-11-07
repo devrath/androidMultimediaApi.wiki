@@ -1,3 +1,12 @@
+| **`Contents`** |
+| -------------- |
+| [`Muxing`]() |
+| [`Demuxing`]() |
+| [`Muxing` and `Demuxing` in together]() |
+| [`Media Containers`]() |
+
+
+
 ### `Muxing`
 * `Muxing` is also called `multiplexing`.
 * `Muxing` plays an important role in video processing.
@@ -29,6 +38,6 @@
 * We have `video`, `audio`, `subtitles` etc and all these are wrapped together. 
 * `Wrapped together` is also called `muxed together`. 
 * So when you are creating a media file like `mp4`, below are muxed together to form an output file.
-  * We have video from camera.
+  * We have video from the camera.
   * We have audio from the microphone.
-* When you play that file of `mp4`. Your player demuxes it, It pulls out the video to play in `video`, It pulls out `audio` to play in the speaker, if any subtitles it draws them to be drawn in the bottom.
+* When you play that file of `mp4`. Your player demuxes it, It pulls out the video to play in `video`, It pulls out `audio` to play in the speaker if any subtitles it draws them to be drawn in the bottom.
