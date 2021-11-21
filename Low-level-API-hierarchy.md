@@ -42,4 +42,16 @@
 * To handle the encrypted video, You will need a `media-DRM` to manage the session and `media-crypto` to interact with video codec.
 
 
+### `High-level diagram of media recorder flow`
+<p align="center">
+  <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/media_recorder_high_level.png">
+</p>
+
+
+
+### `Detailed-level diagram of media recorder flow`
+<p align="center">
+  <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/media_recorder_detailed_level.png">
+</p>
+
 
