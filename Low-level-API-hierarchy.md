@@ -47,11 +47,13 @@
   <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/media_recorder_high_level.png">
 </p>
 
-
+* Compared to `media player`, The `media recorder` is the inverse version of it. 
 
 ### `Detailed-level diagram of media recorder flow`
 <p align="center">
   <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/media_recorder_detailed_level.png">
 </p>
+
+* The media Recorder is  combina
 
 
