@@ -15,3 +15,6 @@
 * The `codec` processes the `buffer packets` one by one and transforms them.
 * Finally the client again requests it or receives the transformed `buffer packets`. 
 * After receiving the `buffer packets` from the codec, The client utilizes them and sends the emptied `buffer packets` back to `codec`.
+
+### `More information`
+* `Codec` is used to decode a media file and encode it to another one.
