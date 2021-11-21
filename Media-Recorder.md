@@ -1,4 +1,7 @@
-
+| `Contents` |
+| ---------- |
+| [High-level diagram of media recorder flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#high-level-diagram-of-media-recorder-flow) |
+| [Detailed-level diagram of media recorder flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#detailed-level-diagram-of-media-recorder-flow) |
 
 ### `High-level diagram of media recorder flow`
 <p align="center">
