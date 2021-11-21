@@ -16,6 +16,6 @@
 
 ### `Detailed-level diagram of media player flow`
 <p align="center">
-  <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/detailed_diagram.png">
+  <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/detaileddiagram.png">
 </p>
 
