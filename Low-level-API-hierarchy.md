@@ -3,8 +3,8 @@
 | [Hierarchy of API](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#hierarchy-of-api) |
 | [High-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#high-level-diagram-of-media-player-flow) |
 | [Detailed-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#detailed-level-diagram-of-media-player-flow) |
-| [High-level diagram of media recorder flow]() |
-| [Detailed-level diagram of media recorder flow]() |
+| [High-level diagram of media recorder flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#high-level-diagram-of-media-recorder-flow) |
+| [Detailed-level diagram of media recorder flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#detailed-level-diagram-of-media-recorder-flow) |
 
 
 
