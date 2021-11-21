@@ -8,3 +8,9 @@
 <p align="center">
   <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/high_level_diagram.png">
 </p>
+
+### `Detailed-level diagram of media player flow`
+<p align="center">
+  <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/detailed_diagram.png">
+</p>
+
