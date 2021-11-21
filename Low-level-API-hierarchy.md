@@ -54,6 +54,5 @@
   <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/media_recorder_detailed_level.png">
 </p>
 
-* The media Recorder is  combina
-
-
+* The media Recorder is a combination of media codecs that include `audio/video` codecs.
+* The data from the codecs is passed into the `media muxer` that generates a `video file`.
