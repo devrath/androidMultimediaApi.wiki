@@ -17,6 +17,7 @@
 <p align="center">
   <img src="https://github.com/devrath/androidMultimediaApi/blob/main/assets/detaileddiagram.png">
 </p>
+
 * Adding to the points of higher level diagram, Here we divide the `media player` into further parts
   * `MediaExtractor`
   * `Media Codec`
