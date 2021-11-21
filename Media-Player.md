@@ -1,7 +1,7 @@
 | `Contents` |
 | ---------- |
-| [High-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#high-level-diagram-of-media-player-flow) |
-| [Detailed-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Low-level-API-hierarchy#detailed-level-diagram-of-media-player-flow) |
+| [High-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Media-Player#high-level-diagram-of-media-player-flow) |
+| [Detailed-level diagram of media player flow](https://github.com/devrath/androidMultimediaApi/wiki/Media-Player#detailed-level-diagram-of-media-player-flow) |
 
 ### `High-level diagram of media player flow`
 <p align="center">
